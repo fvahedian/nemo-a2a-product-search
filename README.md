@@ -23,7 +23,10 @@ This is not a hardcoded pipeline. The NeMo ReAct orchestrator decides which tool
 
 ---
 
-## Project Structurnemo-a2a-product-search/
+## Project Structure
+
+-----
+nemo-a2a-product-search/
 ├── product_search_agent/           # NeMo workflow package
 │   ├── configs/config.yml          # YAML workflow definition
 │   └── src/product_search_agent/
@@ -40,8 +43,8 @@ This is not a hardcoded pipeline. The NeMo ReAct orchestrator decides which tool
 │   └── profiler.py                 # NeMo trace profiler
 ├── .env.example
 ├── requirements.txt
-── README.md
----
+└── README.md
+--------
 
 ## Quick Start
 
