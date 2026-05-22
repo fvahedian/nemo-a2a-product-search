@@ -1,13 +1,12 @@
-
 # Agentic Product Search with NVIDIA NeMo Agent Toolkit
 
-A production-grade multi-agent product search system built on NVIDIA NeMo Agent Toolkit v1.6.0, demonstrating A2A protocol, ReAct orchestration, session memory, and end-to-end evaluation on the Amazon ESCI public benchmark.
+A  multi-agent product search system built on NVIDIA NeMo Agent Toolkit v1.6.0, demonstrating A2A protocol, ReAct orchestration, session memory, and end-to-end evaluation on the Amazon ESCI public benchmark.
 
 ---
 
-## What Makes This Genuinely Agentic
+##  Agentic Workflow
 
-This is not a hardcoded pipeline. The NeMo ReAct orchestrator decides which tools to call and in what order, uses session memory to personalize intent classification across turns, retries with query reformulation when search confidence is low, and honestly reports failure rather than hallucinating results.
+ The NeMo ReAct orchestrator decides which tools to call and in what order, uses session memory to personalize intent classification across turns, retries with query reformulation when search confidence is low, and honestly reports failure rather than hallucinating results.
 
 ---
 
@@ -22,9 +21,10 @@ This is not a hardcoded pipeline. The NeMo ReAct orchestrator decides which tool
 - File tracing exporter — capture function-level execution traces
 
 ---
+
 ## Project Structure
 
-\```
+```
 nemo-a2a-product-search/
 ├── product_search_agent/           # NeMo workflow package
 │   ├── configs/config.yml          # YAML workflow definition
@@ -43,9 +43,10 @@ nemo-a2a-product-search/
 ├── .env.example
 ├── requirements.txt
 └── README.md
-\```
+```
 
 ---
+
 ## Quick Start
 
 ### 1. Setup
@@ -54,7 +55,7 @@ nemo-a2a-product-search/
 conda create -n nemo_a2a python=3.11 -y
 conda activate nemo_a2a
 
-git clone https://github.com/your-username/nemo-a2a-product-search.git
+git clone https://github.com/fvahedian/nemo-a2a-product-search.git
 cd nemo-a2a-product-search
 
 pip install nvidia-nat-core nvidia-nat-a2a nvidia-nat-langchain \
@@ -130,7 +131,7 @@ python eval/profiler.py
 - product_search: ~18s — 2-3 LLM calls for ranking and retry
 - memory_write_tool: ~0ms — file I/O, negligible
 
-Product search dominates latency. In production, replacing LLM reranking with a  bi-encoder (embedding model and indexing) reduces this to ms on CPU.
+Product search dominates latency. In production, replacing LLM reranking with a bi-encoder reduces this to sub-30ms on CPU.
 
 ---
 
@@ -161,5 +162,5 @@ https://github.com/amazon-science/esci-data
 
 ## Author
 
-Fatemeh vahedian — Senior ML Scientist, Search and Discovery at Lowe's
+Fatemeh Vahedian — Senior ML Scientist, Search and Discovery at Lowe's
 
