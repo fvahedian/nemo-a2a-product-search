@@ -139,9 +139,8 @@ Product search dominates latency. In production, replacing LLM reranking with a 
 
 This prototype uses LLM-based reranking to keep the system self-contained and focus on the agentic orchestration layer.
 
-In production, the retrieval step would use a BGE bi-encoder fine-tuned with hard negative mining, achieving sub-30ms CPU latency via ONNX/FP16 quantization and FAISS ANN search. This is the architecture the author has in production at Lowe's. The NeMo orchestration layer remains identical — only the search_tool.py implementation changes.
+for scalability, the retrieval step would use a bi-encoder fine-tuned to achive ms CPU latency via ONNX/FP16 quantization and FAISS ANN search The NeMo orchestration layer remains identical — only the search_tool.py implementation changes.
 
-For memory, NeMo Agent Toolkit supports Mem0, Redis, and Zep as drop-in backends via nvidia-nat-mem0ai and nvidia-nat-redis plugins. Swap with a single config change — no code changes needed.
 
 ---
 
