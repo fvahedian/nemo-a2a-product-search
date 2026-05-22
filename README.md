@@ -22,10 +22,9 @@ This is not a hardcoded pipeline. The NeMo ReAct orchestrator decides which tool
 - File tracing exporter — capture function-level execution traces
 
 ---
-
 ## Project Structure
 
------
+\```
 nemo-a2a-product-search/
 ├── product_search_agent/           # NeMo workflow package
 │   ├── configs/config.yml          # YAML workflow definition
@@ -44,8 +43,9 @@ nemo-a2a-product-search/
 ├── .env.example
 ├── requirements.txt
 └── README.md
---------
+\```
 
+---
 ## Quick Start
 
 ### 1. Setup
