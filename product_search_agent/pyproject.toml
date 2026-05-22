@@ -1,0 +1,14 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = ["setuptools >= 64"]
+
+[project]
+name = "product_search_agent"
+version = "0.1.0"
+dependencies = []
+requires-python = ">=3.11,<3.14"
+description = "A2A Product Search Agent using NVIDIA NeMo Agent Toolkit"
+classifiers = ["Programming Language :: Python"]
+
+[project.entry-points.'nat.components']
+product_search_agent = "product_search_agent.register"

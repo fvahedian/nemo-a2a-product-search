@@ -1,0 +1,46 @@
+# product_search_agent/configs/config.yml
+general:
+  telemetry:
+    tracing:
+      file_exporter:
+        _type: file
+        output_path: eval/traces.jsonl
+        project: product_search_agent
+        mode: append
+
+functions:
+  intent_classifier:
+    _type: intent_classifier
+    model_name: meta/llama-3.1-70b-instruct
+    temperature: 0.0
+
+  product_search:
+    _type: product_search
+    model_name: meta/llama-3.1-70b-instruct
+    max_retries: 2
+    min_confidence: 0.5
+
+  memory_read_tool:
+    _type: memory_read_tool
+    max_history: 5
+
+  memory_write_tool:
+    _type: memory_write_tool
+
+llms:
+  nim_llm:
+    _type: nim
+    model_name: meta/llama-3.1-70b-instruct
+    temperature: 0.0
+
+workflow:
+  _type: react_agent
+  llm_name: nim_llm
+  tool_names:
+    - intent_classifier
+    - product_search
+    - memory_read_tool
+    - memory_write_tool
+  verbose: true
+  max_iterations: 8
+  parse_agent_response_max_retries: 3

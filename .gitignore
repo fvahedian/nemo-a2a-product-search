@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+eval/memory/
+eval/traces.jsonl
+eval/results.json
+dist/
+build/
+.venv/
+eval/session_memory.json
+eval/debug_response.py

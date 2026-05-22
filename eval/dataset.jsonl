@@ -1,0 +1,5 @@
+{"query": "bathroom fan with light", "expected_intent": "PRODUCT", "expected_label": "Exact"}
+{"query": "110cfm bathroom exhaust fan without light", "expected_intent": "PRODUCT", "expected_label": "Exact"}
+{"query": "bathroom fan quiet", "expected_intent": "PRODUCT", "expected_label": "Exact"}
+{"query": "household ventilation fans", "expected_intent": "PRODUCT", "expected_label": "Exact"}
+{"query": "dirt bike tools", "expected_intent": "PRODUCT", "expected_label": "Exact"}
